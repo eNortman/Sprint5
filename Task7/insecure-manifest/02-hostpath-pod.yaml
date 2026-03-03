@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hostpath-pod
+  namespace: audit-zone
+spec:
+  containers:
+    - name: storage-thief
+      image: alpine
+      command: ["sh", "-c", "sleep 1d"]
+      volumeMounts:
+        - mountPath: /host-data
+          name: host-volume
+  volumes:
+    - name: host-volume
+      hostPath:
+        path: /etc
+        type: Directory

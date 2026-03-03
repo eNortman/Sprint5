@@ -1,0 +1,19 @@
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: k8spsphost
+spec:
+  crd:
+    spec:
+      names:
+        kind: k8sPSPHost
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package k8spsphost
+        # Проверка на hostPath
+        violation[{"msg": msg}] {
+          volume := input.review.object.spec.volumes[_]
+          volume.hostPath
+          msg := sprintf("HostPath volume is not allowed: %v", [volume.name])
+        }
