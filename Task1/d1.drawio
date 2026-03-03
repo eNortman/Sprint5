@@ -1,0 +1,156 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Blank" id="OiAuQQ5-jkhnhpoiInlv">
+    <mxGraphModel dx="1123" dy="769" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-141" value="Безопасность данных" style="ellipse;whiteSpace=wrap;html=1;align=center;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};treeFolding=1;treeMoving=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-142" value="выделенные категории данных" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="520" y="230" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-143" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-142" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="350" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-176" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" edge="1" parent="1" source="m_VVLnpZtDvqpYmrWR2y-144" target="m_VVLnpZtDvqpYmrWR2y-175">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-144" value="публичные" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="790" y="110" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-145" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-144" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-157" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="m_VVLnpZtDvqpYmrWR2y-180" target="m_VVLnpZtDvqpYmrWR2y-156">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="895" y="880" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-165" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="m_VVLnpZtDvqpYmrWR2y-180" target="m_VVLnpZtDvqpYmrWR2y-164">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="895" y="880" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-193" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" edge="1" parent="1" source="m_VVLnpZtDvqpYmrWR2y-150" target="m_VVLnpZtDvqpYmrWR2y-192">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-194" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="m_VVLnpZtDvqpYmrWR2y-150">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-195" value="Судя по всему,&lt;br&gt;представленная система&amp;nbsp;&lt;br&gt;не обрабатывает &lt;br&gt;этот класс данных" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="m_VVLnpZtDvqpYmrWR2y-194">
+          <mxGeometry x="1" y="-2" relative="1" as="geometry">
+            <mxPoint x="50" y="-32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-150" value="секретные" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="760" y="850" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-151" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-150" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-152" value="БД CRM по собственникам (ПДн)" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1230" y="500" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-153" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-152" parent="1" source="m_VVLnpZtDvqpYmrWR2y-180">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="575" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-154" value="БД данных услуг ЖКХ по собственникам" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1220" y="220" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-155" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-154" parent="1" source="m_VVLnpZtDvqpYmrWR2y-184">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="575" as="sourcePoint" />
+            <mxPoint x="1140" y="480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1090" y="360" />
+              <mxPoint x="1140" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-156" value="БД сервиса аутентификации" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1210" y="660" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-158" value="БД проведения онлайн тура (ПДн)" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1265" y="440" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-159" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-158" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1150" y="570" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-160" value="БД для хранения информации об объектах&amp;nbsp;&lt;div&gt;недвижимости и сделкам по ним&lt;/div&gt;" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1200" y="720" width="290" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-161" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-160" parent="1" source="m_VVLnpZtDvqpYmrWR2y-180">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="575" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-162" value="База данных объектов недвижимости" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="950" y="10" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-163" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-162" parent="1" source="m_VVLnpZtDvqpYmrWR2y-144">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-164" value="БД сервиса аутентификации&lt;div&gt;покупателей&lt;/div&gt;" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1180" y="840" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-166" value="БД CRM&amp;nbsp;&lt;div&gt;(системы управления &lt;br&gt;клиентскими данными)&lt;/div&gt;" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1250" y="570" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-167" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-166" parent="1" source="m_VVLnpZtDvqpYmrWR2y-180">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="575" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-175" value="данные доступны для &lt;br&gt;публичного просмотра, но требуют защиты от изменений&lt;br&gt;&lt;b&gt;Риск утечки&lt;/b&gt;: отсутствует&lt;br&gt;&lt;b&gt;Риск модификации или утери&lt;/b&gt;: средний" style="whiteSpace=wrap;html=1;verticalAlign=bottom;fillColor=none;autosize=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="790" y="180" width="340" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-183" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" edge="1" parent="1" source="m_VVLnpZtDvqpYmrWR2y-180" target="m_VVLnpZtDvqpYmrWR2y-182">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-180" value="конфиденциальные" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="940" y="540" width="205" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-181" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-180" parent="1" source="m_VVLnpZtDvqpYmrWR2y-142">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="910" y="690" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-182" value="данные представляют собой коммерческую тайну,&amp;nbsp;&lt;div&gt;песональные данные субъектов или&amp;nbsp; информацию о деятельности компании.&lt;/div&gt;&lt;div&gt;модификация или огласка этих данных могут нанести ущерб репутации и нарушению&lt;/div&gt;&lt;div&gt;законодательства&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;b&gt;Риск утечки&lt;/b&gt;: высокий - последствиями могут быть штрафы и судебные иски&lt;br&gt;&lt;b&gt;Риск модификации или утери&lt;/b&gt;: высокий&lt;/div&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;verticalAlign=bottom;fillColor=none;autosize=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="930" width="500" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-187" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" edge="1" parent="1" source="m_VVLnpZtDvqpYmrWR2y-184" target="m_VVLnpZtDvqpYmrWR2y-186">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-184" value="внутренние" style="whiteSpace=wrap;html=1;shape=partialRectangle;top=0;left=0;bottom=1;right=0;points=[[0,1],[1,1]];fillColor=none;align=center;verticalAlign=bottom;routingCenterY=0.5;snapToPoint=1;recursiveResize=0;autosize=1;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;entityRelationEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;,&quot;segment&quot;:10,&quot;curved&quot;:1,&quot;sourcePerimeterSpacing&quot;:0,&quot;targetPerimeterSpacing&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="960" y="280" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-185" value="" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;" edge="1" target="m_VVLnpZtDvqpYmrWR2y-184" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-186" value="&lt;span style=&quot;&quot;&gt;данные доступны для&lt;/span&gt;&lt;br style=&quot;&quot;&gt;&lt;span style=&quot;&quot;&gt;просмотра широкому кругу лиц:&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;&quot;&gt;авторизованные пользователя и сотрудники компании.&lt;br&gt;требуют защиты от изменений&lt;/span&gt;&lt;br style=&quot;&quot;&gt;&lt;span style=&quot;&quot;&gt;&lt;b&gt;Риск утечки&lt;/b&gt;: низкий - утечка скорее создаст неудобства, чем ущерб&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&lt;b&gt;Риск модификации или утери&lt;/b&gt;: высокий&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;verticalAlign=bottom;fillColor=none;autosize=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="890" y="330" width="410" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="m_VVLnpZtDvqpYmrWR2y-192" value="&lt;span style=&quot;&quot;&gt;данные представляют собой&amp;nbsp; тайну компании,&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;Риск утечки&lt;/b&gt;: недопустим -&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;может привести к потере рыночной&amp;nbsp;&lt;/span&gt;&lt;div&gt;позиции и банкротству.&amp;nbsp;&lt;/div&gt;&lt;b&gt;Риск модификации или утери&lt;/b&gt;: недопустим&lt;/div&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;verticalAlign=bottom;fillColor=none;autosize=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="610" y="1000" width="380" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
