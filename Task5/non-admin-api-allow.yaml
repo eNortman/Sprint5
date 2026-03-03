@@ -1,0 +1,72 @@
+---
+# 1. Front <-> Back
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: user-segment-policy
+  namespace: prop-development
+spec:
+  podSelector:
+    matchExpressions:
+      - {key: role, operator: In, values: [front-end, back-end-api]}
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+    # Разрешаем входящий трафик 
+    - from:
+      - podSelector:
+          matchExpressions:
+            - {key: role, operator: In, values: [front-end, back-end-api]}
+  egress:
+    #  исходящий 
+    - to:
+      - podSelector:
+          matchExpressions:
+            - {key: role, operator: In, values: [front-end, back-end-api]}
+
+---
+# 2. Admin Front <-> Admin Back
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: admin-segment-policy
+  namespace: prop-development
+spec:
+  podSelector:
+    matchExpressions:
+      - {key: role, operator: In, values: [admin-front-end, admin-back-end-api]}
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+    - from:
+      - podSelector:
+          matchExpressions:
+            - {key: role, operator: In, values: [admin-front-end, admin-back-end-api]}
+  egress:
+    - to:
+      - podSelector:
+          matchExpressions:
+            - {key: role, operator: In, values: [admin-front-end, admin-back-end-api]}
+---
+# 3 разрешить DNS
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-dns-access
+  namespace: prop-development
+spec:
+  podSelector: {} 
+  policyTypes:
+  - Egress
+  egress:
+  - to:
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: kube-system
+    ports:
+    - protocol: UDP
+      port: 53
+    - protocol: TCP
+      port: 53      
