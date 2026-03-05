@@ -1,0 +1,70 @@
+######################
+### создание ролей ###
+
+# 1. Роль View- (Минимальный доступ: только поды и их статус, без конфигов)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: view-minus
+rules:
+- apiGroups: [""]
+  resources: ["pods", "pods/status"]
+  verbs: ["get", "list", "watch"]
+---
+# 2. Остальные роли (cluster-admin, admin, edit, view) 
+# являются встроенными (по умолчанию есть в K8s), 
+# поэтому создавать их не нужно.
+
+####################
+### связка ролей ###
+
+# NAMESPACE #
+
+# Привязка Инженера по эксплуатации (Edit)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: ops-edit-binding
+  namespace: prop-development
+subjects:
+- kind: User
+  name: ops-engineer
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: Role
+  name: edit # Встроенная роль
+  apiGroup: rbac.authorization.k8s.io
+---
+# Привязка Аналитиков и PO (View)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: business-view-binding
+  namespace: prop-development
+subjects:
+- kind: User
+  name: analyst-user
+  apiGroup: rbac.authorization.k8s.io
+- kind: User
+  name: product-owner
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: Role
+  name: view # Встроенная роль
+  apiGroup: rbac.authorization.k8s.io
+---
+# Привязка Менеджеров (View-)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: manager-limited-binding
+  namespace: prop-development
+subjects:
+- kind: User
+  name: manager-user
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: view-minus #  кастомная роль
+  apiGroup: rbac.authorization.k8s.io
+

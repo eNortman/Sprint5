@@ -1,0 +1,25 @@
+apiVersion: audit.k8s.io/v1
+kind: Policy
+rules:
+  # 1. попытки создания подов в audit-zone 
+  - level: RequestResponse
+    resources:
+      - group: ""
+        resources: ["pods"]
+    namespaces: ["audit-zone"]
+    verbs: ["create"]
+
+  # 2. события отказов от Gatekeeper и Admission Controllers
+  - level: Metadata
+    verbs: ["create", "update", "patch", "delete"]
+    omitStages:
+      - "RequestReceived"
+
+  # 3. изменения политик безопасности (Constraints и Templates)
+  - level: Request
+    resources:
+      - group: "templates.gatekeeper.sh"
+      - group: "constraints.gatekeeper.sh"
+
+  # 4. остальное
+  - level: Metadata
